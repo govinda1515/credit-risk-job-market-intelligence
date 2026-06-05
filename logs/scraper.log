@@ -1,0 +1,298 @@
+2026-05-24 15:27:56 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:27:56 │ INFO    │ main │ STEP 1 / 5 │ Web Scraping
+2026-05-24 15:27:56 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:27:56 │ INFO    │ scraper │ ════════════════════════════════════════════════════════════
+2026-05-24 15:27:56 │ INFO    │ scraper │   Credit Risk Job Market Scraper – Session Start
+2026-05-24 15:27:56 │ INFO    │ scraper │ ════════════════════════════════════════════════════════════
+2026-05-24 15:27:56 │ INFO    │ scraper │ [Mock] Generating synthetic data for keyword: 'credit risk analyst'
+2026-05-24 15:27:56 │ INFO    │ scraper │ [Mock] Generated 24 synthetic jobs for 'credit risk analyst'
+2026-05-24 15:27:56 │ INFO    │ scraper │ [Mock] Generating synthetic data for keyword: 'financial risk analyst'
+2026-05-24 15:27:56 │ INFO    │ scraper │ [Mock] Generated 25 synthetic jobs for 'financial risk analyst'
+2026-05-24 15:27:56 │ INFO    │ scraper │ [Mock] Generating synthetic data for keyword: 'machine learning finance'
+2026-05-24 15:27:56 │ INFO    │ scraper │ [Mock] Generated 25 synthetic jobs for 'machine learning finance'
+2026-05-24 15:27:56 │ INFO    │ scraper │ [Mock] Generating synthetic data for keyword: 'data scientist banking'
+2026-05-24 15:27:56 │ INFO    │ scraper │ [Mock] Generated 21 synthetic jobs for 'data scientist banking'
+2026-05-24 15:27:56 │ INFO    │ scraper │ [Mock] Generating synthetic data for keyword: 'quantitative analyst'
+2026-05-24 15:27:56 │ INFO    │ scraper │ [Mock] Generated 26 synthetic jobs for 'quantitative analyst'
+2026-05-24 15:27:56 │ INFO    │ scraper │ [Mock] Generating synthetic data for keyword: 'risk model developer'
+2026-05-24 15:27:56 │ INFO    │ scraper │ [Mock] Generated 28 synthetic jobs for 'risk model developer'
+2026-05-24 15:27:56 │ INFO    │ scraper │ Total records before dedup : 149
+2026-05-24 15:27:56 │ INFO    │ scraper │ Total records after  dedup : 149
+2026-05-24 15:27:56 │ INFO    │ scraper │ Raw data saved → /home/claude/credit_risk_intelligence/data/raw_jobs.csv  (149 rows)
+2026-05-24 15:27:56 │ INFO    │ main │ ✓ Scraped 149 raw records
+2026-05-24 15:27:56 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:27:56 │ INFO    │ main │ STEP 2 / 5 │ Data Cleaning & Feature Engineering
+2026-05-24 15:27:56 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:27:56 │ INFO    │ cleaner │ Loading raw data from /home/claude/credit_risk_intelligence/data/raw_jobs.csv
+2026-05-24 15:27:56 │ INFO    │ cleaner │ Shape on load: (149, 10)
+2026-05-24 15:27:56 │ INFO    │ cleaner │ Dropped 0 duplicate job_ids
+2026-05-24 15:27:56 │ INFO    │ cleaner │ Salary parsed – 86.6% have numeric value
+2026-05-24 15:27:57 │ INFO    │ cleaner │ Clean dataset shape: (149, 59)
+2026-05-24 15:27:57 │ INFO    │ cleaner │ Clean data saved → /home/claude/credit_risk_intelligence/data/clean_jobs.csv
+2026-05-24 15:27:57 │ INFO    │ main │ ✓ Clean dataset: 149 rows, 59 columns
+2026-05-24 15:27:57 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:27:57 │ INFO    │ main │ STEP 3 / 5 │ Exploratory Data Analysis
+2026-05-24 15:27:57 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:27:59 │ INFO    │ eda │ Running EDA – 149 rows, 59 columns
+2026-05-24 15:27:59 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/01_top_skills.png
+2026-05-24 15:27:59 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/02_hiring_trend.png
+2026-05-24 15:28:00 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/03_location_distribution.png
+2026-05-24 15:28:00 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/04_experience_analysis.png
+2026-05-24 15:28:00 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/05_salary_distribution.png
+2026-05-24 15:28:01 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/06_skill_salary_correlation.png
+2026-05-24 15:28:01 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/07_skill_cooccurrence_heatmap.png
+2026-05-24 15:28:01 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/08_top_companies.png
+2026-05-24 15:28:02 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/09_skills_wordcloud.png
+2026-05-24 15:28:02 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/10_skill_by_level.png
+2026-05-24 15:28:02 │ INFO    │ eda │ EDA complete – 10 plots saved to /home/claude/credit_risk_intelligence/output
+2026-05-24 15:28:02 │ INFO    │ main │ ✓ Generated 10 EDA visualisations
+2026-05-24 15:28:02 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:28:02 │ INFO    │ main │ STEP 4 / 5 │ AI-Assisted Insights Generation
+2026-05-24 15:28:02 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:28:02 │ INFO    │ insights │ Insights report saved → /home/claude/credit_risk_intelligence/reports/insights_report.md
+2026-05-24 15:28:02 │ INFO    │ main │ ✓ Insights report generated (5209 chars)
+2026-05-24 15:28:02 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:28:02 │ INFO    │ main │ STEP 5 / 5 │ ML-Ready Dataset Engineering
+2026-05-24 15:28:02 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:28:03 │ INFO    │ dataset_eng │ ML dataset saved → /home/claude/credit_risk_intelligence/data/ml_ready_dataset.csv  (149 rows, 51 features, 4 targets)
+2026-05-24 15:28:10 │ INFO    │ main │ ⏭  Skipping scraping – using existing /home/claude/credit_risk_intelligence/data/raw_jobs.csv
+2026-05-24 15:28:10 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:28:10 │ INFO    │ main │ STEP 2 / 5 │ Data Cleaning & Feature Engineering
+2026-05-24 15:28:10 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:28:10 │ INFO    │ cleaner │ Loading raw data from /home/claude/credit_risk_intelligence/data/raw_jobs.csv
+2026-05-24 15:28:10 │ INFO    │ cleaner │ Shape on load: (149, 10)
+2026-05-24 15:28:10 │ INFO    │ cleaner │ Dropped 0 duplicate job_ids
+2026-05-24 15:28:10 │ INFO    │ cleaner │ Salary parsed – 86.6% have numeric value
+2026-05-24 15:28:10 │ INFO    │ cleaner │ Clean dataset shape: (149, 59)
+2026-05-24 15:28:10 │ INFO    │ cleaner │ Clean data saved → /home/claude/credit_risk_intelligence/data/clean_jobs.csv
+2026-05-24 15:28:10 │ INFO    │ main │ ✓ Clean dataset: 149 rows, 59 columns
+2026-05-24 15:28:10 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:28:10 │ INFO    │ main │ STEP 3 / 5 │ Exploratory Data Analysis
+2026-05-24 15:28:10 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:28:11 │ INFO    │ eda │ Running EDA – 149 rows, 59 columns
+2026-05-24 15:28:12 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/01_top_skills.png
+2026-05-24 15:28:12 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/02_hiring_trend.png
+2026-05-24 15:28:12 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/03_location_distribution.png
+2026-05-24 15:28:12 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/04_experience_analysis.png
+2026-05-24 15:28:12 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/05_salary_distribution.png
+2026-05-24 15:28:13 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/06_skill_salary_correlation.png
+2026-05-24 15:28:13 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/07_skill_cooccurrence_heatmap.png
+2026-05-24 15:28:13 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/08_top_companies.png
+2026-05-24 15:28:14 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/09_skills_wordcloud.png
+2026-05-24 15:28:14 │ INFO    │ eda │ Saved plot → /home/claude/credit_risk_intelligence/output/10_skill_by_level.png
+2026-05-24 15:28:14 │ INFO    │ eda │ EDA complete – 10 plots saved to /home/claude/credit_risk_intelligence/output
+2026-05-24 15:28:14 │ INFO    │ main │ ✓ Generated 10 EDA visualisations
+2026-05-24 15:28:14 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:28:14 │ INFO    │ main │ STEP 4 / 5 │ AI-Assisted Insights Generation
+2026-05-24 15:28:14 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:28:14 │ INFO    │ insights │ Insights report saved → /home/claude/credit_risk_intelligence/reports/insights_report.md
+2026-05-24 15:28:14 │ INFO    │ main │ ✓ Insights report generated (5209 chars)
+2026-05-24 15:28:14 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:28:14 │ INFO    │ main │ STEP 5 / 5 │ ML-Ready Dataset Engineering
+2026-05-24 15:28:14 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-05-24 15:28:14 │ INFO    │ dataset_eng │ ML dataset saved → /home/claude/credit_risk_intelligence/data/ml_ready_dataset.csv  (149 rows, 51 features, 4 targets)
+2026-05-24 15:28:14 │ INFO    │ dataset_eng │ ML schema saved → /home/claude/credit_risk_intelligence/output/ml_dataset_schema.json
+2026-05-24 15:28:14 │ INFO    │ main │ ✓ ML dataset: 149 rows, 61 columns
+2026-05-24 15:28:14 │ INFO    │ main │ ════════════════════════════════════════════════════════════
+2026-05-24 15:28:14 │ INFO    │ main │   Pipeline Complete – 4.1 seconds
+2026-05-24 15:28:14 │ INFO    │ main │ ════════════════════════════════════════════════════════════
+2026-05-24 15:28:14 │ INFO    │ main │   Outputs:
+2026-05-24 15:28:14 │ INFO    │ main │     Raw data    : /home/claude/credit_risk_intelligence/data/raw_jobs.csv
+2026-05-24 15:28:14 │ INFO    │ main │     Clean data  : /home/claude/credit_risk_intelligence/data/clean_jobs.csv
+2026-05-24 15:28:14 │ INFO    │ main │     ML dataset  : /home/claude/credit_risk_intelligence/data/ml_ready_dataset.csv
+2026-05-24 15:28:14 │ INFO    │ main │     EDA plots   : /home/claude/credit_risk_intelligence/output/
+2026-05-24 15:28:14 │ INFO    │ main │     Report      : /home/claude/credit_risk_intelligence/reports/insights_report.md
+2026-06-06 00:27:10 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-06-06 00:27:10 │ INFO    │ main │ STEP 1 / 5 │ Web Scraping
+2026-06-06 00:27:10 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-06-06 00:30:12 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-06-06 00:30:12 │ INFO    │ main │ STEP 1 / 5 │ Web Scraping
+2026-06-06 00:30:12 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-06-06 00:30:13 │ INFO    │ scraper │ ════════════════════════════════════════════════════════════
+2026-06-06 00:30:13 │ INFO    │ scraper │   Credit Risk Job Market Scraper – Session Start
+2026-06-06 00:30:13 │ INFO    │ scraper │ ════════════════════════════════════════════════════════════
+2026-06-06 00:30:13 │ INFO    │ scraper │ [Remotive] Scraping keyword: 'credit risk analyst'
+2026-06-06 00:30:13 │ DEBUG   │ http │ Fetching: https://remotive.com/api/remote-jobs | params={'search': 'credit risk analyst', 'limit': 50}
+2026-06-06 00:30:14 │ INFO    │ http │ ✓ https://remotive.com/api/remote-jobs [42997 bytes]
+2026-06-06 00:30:14 │ ERROR   │ scraper │ [Remotive] Error for 'credit risk analyst': Expecting value: line 1 column 1 (char 0)
+2026-06-06 00:30:14 │ INFO    │ scraper │   → 0 records from remotive / 'credit risk analyst'
+2026-06-06 00:30:14 │ INFO    │ scraper │ [Remotive] Scraping keyword: 'financial risk analyst'
+2026-06-06 00:30:14 │ DEBUG   │ http │ Fetching: https://remotive.com/api/remote-jobs | params={'search': 'financial risk analyst', 'limit': 50}
+2026-06-06 00:30:16 │ INFO    │ http │ ✓ https://remotive.com/api/remote-jobs [42954 bytes]
+2026-06-06 00:30:16 │ ERROR   │ scraper │ [Remotive] Error for 'financial risk analyst': Expecting value: line 1 column 1 (char 0)
+2026-06-06 00:30:16 │ INFO    │ scraper │   → 0 records from remotive / 'financial risk analyst'
+2026-06-06 00:30:16 │ INFO    │ scraper │ [Remotive] Scraping keyword: 'machine learning finance'
+2026-06-06 00:30:16 │ DEBUG   │ http │ Fetching: https://remotive.com/api/remote-jobs | params={'search': 'machine learning finance', 'limit': 50}
+2026-06-06 00:30:17 │ INFO    │ http │ ✓ https://remotive.com/api/remote-jobs [372211 bytes]
+2026-06-06 00:30:17 │ INFO    │ scraper │ [Remotive] Found 24 listings for 'machine learning finance'
+2026-06-06 00:30:18 │ INFO    │ scraper │   → 24 records from remotive / 'machine learning finance'
+2026-06-06 00:30:18 │ INFO    │ scraper │ [Remotive] Scraping keyword: 'data scientist banking'
+2026-06-06 00:30:18 │ DEBUG   │ http │ Fetching: https://remotive.com/api/remote-jobs | params={'search': 'data scientist banking', 'limit': 50}
+2026-06-06 00:30:19 │ INFO    │ http │ ✓ https://remotive.com/api/remote-jobs [42954 bytes]
+2026-06-06 00:30:19 │ ERROR   │ scraper │ [Remotive] Error for 'data scientist banking': Expecting value: line 1 column 1 (char 0)
+2026-06-06 00:30:19 │ INFO    │ scraper │   → 0 records from remotive / 'data scientist banking'
+2026-06-06 00:30:19 │ INFO    │ scraper │ [Remotive] Scraping keyword: 'quantitative analyst'
+2026-06-06 00:30:19 │ DEBUG   │ http │ Fetching: https://remotive.com/api/remote-jobs | params={'search': 'quantitative analyst', 'limit': 50}
+2026-06-06 00:30:21 │ INFO    │ http │ ✓ https://remotive.com/api/remote-jobs [42954 bytes]
+2026-06-06 00:30:21 │ ERROR   │ scraper │ [Remotive] Error for 'quantitative analyst': Expecting value: line 1 column 1 (char 0)
+2026-06-06 00:30:21 │ INFO    │ scraper │   → 0 records from remotive / 'quantitative analyst'
+2026-06-06 00:30:21 │ INFO    │ scraper │ [Remotive] Scraping keyword: 'risk model developer'
+2026-06-06 00:30:21 │ DEBUG   │ http │ Fetching: https://remotive.com/api/remote-jobs | params={'search': 'risk model developer', 'limit': 50}
+2026-06-06 00:30:23 │ INFO    │ http │ ✓ https://remotive.com/api/remote-jobs [42997 bytes]
+2026-06-06 00:30:23 │ ERROR   │ scraper │ [Remotive] Error for 'risk model developer': Expecting value: line 1 column 1 (char 0)
+2026-06-06 00:30:23 │ INFO    │ scraper │   → 0 records from remotive / 'risk model developer'
+2026-06-06 00:30:23 │ INFO    │ scraper │ [Arbeitnow] Scraping keyword: 'credit risk analyst'
+2026-06-06 00:30:23 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 1}
+2026-06-06 00:30:24 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [406111 bytes]
+2026-06-06 00:30:24 │ INFO    │ scraper │ [Arbeitnow] Page 1 – 4 matched jobs so far
+2026-06-06 00:30:24 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 2}
+2026-06-06 00:30:25 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [459458 bytes]
+2026-06-06 00:30:26 │ INFO    │ scraper │ [Arbeitnow] Page 2 – 11 matched jobs so far
+2026-06-06 00:30:26 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 3}
+2026-06-06 00:30:27 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [472384 bytes]
+2026-06-06 00:30:27 │ INFO    │ scraper │ [Arbeitnow] Page 3 – 17 matched jobs so far
+2026-06-06 00:30:27 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 4}
+2026-06-06 00:30:29 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [480197 bytes]
+2026-06-06 00:30:29 │ INFO    │ scraper │ [Arbeitnow] Page 4 – 23 matched jobs so far
+2026-06-06 00:30:29 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 5}
+2026-06-06 00:30:31 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [532996 bytes]
+2026-06-06 00:30:31 │ INFO    │ scraper │ [Arbeitnow] Page 5 – 32 matched jobs so far
+2026-06-06 00:30:31 │ INFO    │ scraper │   → 32 records from arbeitnow / 'credit risk analyst'
+2026-06-06 00:30:31 │ INFO    │ scraper │ [Arbeitnow] Scraping keyword: 'financial risk analyst'
+2026-06-06 00:30:31 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 1}
+2026-06-06 00:30:33 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [406111 bytes]
+2026-06-06 00:30:33 │ INFO    │ scraper │ [Arbeitnow] Page 1 – 4 matched jobs so far
+2026-06-06 00:30:33 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 2}
+2026-06-06 00:30:35 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [459458 bytes]
+2026-06-06 00:30:35 │ INFO    │ scraper │ [Arbeitnow] Page 2 – 11 matched jobs so far
+2026-06-06 00:30:35 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 3}
+2026-06-06 00:30:37 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [472384 bytes]
+2026-06-06 00:30:38 │ INFO    │ scraper │ [Arbeitnow] Page 3 – 17 matched jobs so far
+2026-06-06 00:30:38 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 4}
+2026-06-06 00:30:39 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [480197 bytes]
+2026-06-06 00:30:39 │ INFO    │ scraper │ [Arbeitnow] Page 4 – 23 matched jobs so far
+2026-06-06 00:30:39 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 5}
+2026-06-06 00:30:41 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [532996 bytes]
+2026-06-06 00:30:41 │ INFO    │ scraper │ [Arbeitnow] Page 5 – 32 matched jobs so far
+2026-06-06 00:30:41 │ INFO    │ scraper │   → 32 records from arbeitnow / 'financial risk analyst'
+2026-06-06 00:30:41 │ INFO    │ scraper │ [Arbeitnow] Scraping keyword: 'machine learning finance'
+2026-06-06 00:30:41 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 1}
+2026-06-06 00:30:42 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [406111 bytes]
+2026-06-06 00:30:42 │ INFO    │ scraper │ [Arbeitnow] Page 1 – 4 matched jobs so far
+2026-06-06 00:30:42 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 2}
+2026-06-06 00:30:44 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [459458 bytes]
+2026-06-06 00:30:44 │ INFO    │ scraper │ [Arbeitnow] Page 2 – 11 matched jobs so far
+2026-06-06 00:30:44 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 3}
+2026-06-06 00:30:46 │ WARNING │ http │ Rate-limited / blocked (429) on https://www.arbeitnow.com/api/job-board-api – backing off
+2026-06-06 00:31:00 │ INFO    │ scraper │   → 11 records from arbeitnow / 'machine learning finance'
+2026-06-06 00:31:00 │ INFO    │ scraper │ [Arbeitnow] Scraping keyword: 'data scientist banking'
+2026-06-06 00:31:00 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 1}
+2026-06-06 00:31:02 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [406111 bytes]
+2026-06-06 00:31:02 │ INFO    │ scraper │ [Arbeitnow] Page 1 – 4 matched jobs so far
+2026-06-06 00:31:02 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 2}
+2026-06-06 00:31:03 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [459458 bytes]
+2026-06-06 00:31:03 │ INFO    │ scraper │ [Arbeitnow] Page 2 – 11 matched jobs so far
+2026-06-06 00:31:03 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 3}
+2026-06-06 00:31:05 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [472384 bytes]
+2026-06-06 00:31:05 │ INFO    │ scraper │ [Arbeitnow] Page 3 – 17 matched jobs so far
+2026-06-06 00:31:05 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 4}
+2026-06-06 00:31:07 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [480197 bytes]
+2026-06-06 00:31:07 │ INFO    │ scraper │ [Arbeitnow] Page 4 – 23 matched jobs so far
+2026-06-06 00:31:07 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 5}
+2026-06-06 00:31:09 │ WARNING │ http │ Rate-limited / blocked (429) on https://www.arbeitnow.com/api/job-board-api – backing off
+2026-06-06 00:31:23 │ INFO    │ scraper │   → 23 records from arbeitnow / 'data scientist banking'
+2026-06-06 00:31:23 │ INFO    │ scraper │ [Arbeitnow] Scraping keyword: 'quantitative analyst'
+2026-06-06 00:31:23 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 1}
+2026-06-06 00:31:25 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [406111 bytes]
+2026-06-06 00:31:25 │ INFO    │ scraper │ [Arbeitnow] Page 1 – 4 matched jobs so far
+2026-06-06 00:31:25 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 2}
+2026-06-06 00:31:26 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [459458 bytes]
+2026-06-06 00:31:26 │ INFO    │ scraper │ [Arbeitnow] Page 2 – 11 matched jobs so far
+2026-06-06 00:31:26 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 3}
+2026-06-06 00:31:28 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [472384 bytes]
+2026-06-06 00:31:28 │ INFO    │ scraper │ [Arbeitnow] Page 3 – 17 matched jobs so far
+2026-06-06 00:31:28 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 4}
+2026-06-06 00:31:30 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [480197 bytes]
+2026-06-06 00:31:30 │ INFO    │ scraper │ [Arbeitnow] Page 4 – 23 matched jobs so far
+2026-06-06 00:31:30 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 5}
+2026-06-06 00:31:31 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [532996 bytes]
+2026-06-06 00:31:32 │ INFO    │ scraper │ [Arbeitnow] Page 5 – 32 matched jobs so far
+2026-06-06 00:31:32 │ INFO    │ scraper │   → 32 records from arbeitnow / 'quantitative analyst'
+2026-06-06 00:31:32 │ INFO    │ scraper │ [Arbeitnow] Scraping keyword: 'risk model developer'
+2026-06-06 00:31:32 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 1}
+2026-06-06 00:31:33 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [406111 bytes]
+2026-06-06 00:31:33 │ INFO    │ scraper │ [Arbeitnow] Page 1 – 4 matched jobs so far
+2026-06-06 00:31:33 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 2}
+2026-06-06 00:31:35 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [459458 bytes]
+2026-06-06 00:31:35 │ INFO    │ scraper │ [Arbeitnow] Page 2 – 11 matched jobs so far
+2026-06-06 00:31:35 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 3}
+2026-06-06 00:31:37 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [472384 bytes]
+2026-06-06 00:31:37 │ INFO    │ scraper │ [Arbeitnow] Page 3 – 17 matched jobs so far
+2026-06-06 00:31:37 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 4}
+2026-06-06 00:31:39 │ INFO    │ http │ ✓ https://www.arbeitnow.com/api/job-board-api [480197 bytes]
+2026-06-06 00:31:39 │ INFO    │ scraper │ [Arbeitnow] Page 4 – 23 matched jobs so far
+2026-06-06 00:31:39 │ DEBUG   │ http │ Fetching: https://www.arbeitnow.com/api/job-board-api | params={'page': 5}
+2026-06-06 00:31:41 │ WARNING │ http │ Rate-limited / blocked (429) on https://www.arbeitnow.com/api/job-board-api – backing off
+2026-06-06 00:31:54 │ INFO    │ scraper │   → 23 records from arbeitnow / 'risk model developer'
+2026-06-06 00:31:54 │ INFO    │ scraper │ [Mock] Generating synthetic data for keyword: 'credit risk analyst'
+2026-06-06 00:31:54 │ INFO    │ scraper │ [Mock] Generated 20 synthetic jobs for 'credit risk analyst'
+2026-06-06 00:31:54 │ INFO    │ scraper │ [Mock] Generating synthetic data for keyword: 'financial risk analyst'
+2026-06-06 00:31:54 │ INFO    │ scraper │ [Mock] Generated 22 synthetic jobs for 'financial risk analyst'
+2026-06-06 00:31:54 │ INFO    │ scraper │ [Mock] Generating synthetic data for keyword: 'machine learning finance'
+2026-06-06 00:31:54 │ INFO    │ scraper │ [Mock] Generated 25 synthetic jobs for 'machine learning finance'
+2026-06-06 00:31:54 │ INFO    │ scraper │ [Mock] Generating synthetic data for keyword: 'data scientist banking'
+2026-06-06 00:31:54 │ INFO    │ scraper │ [Mock] Generated 19 synthetic jobs for 'data scientist banking'
+2026-06-06 00:31:54 │ INFO    │ scraper │ [Mock] Generating synthetic data for keyword: 'quantitative analyst'
+2026-06-06 00:31:54 │ INFO    │ scraper │ [Mock] Generated 19 synthetic jobs for 'quantitative analyst'
+2026-06-06 00:31:54 │ INFO    │ scraper │ [Mock] Generating synthetic data for keyword: 'risk model developer'
+2026-06-06 00:31:54 │ INFO    │ scraper │ [Mock] Generated 29 synthetic jobs for 'risk model developer'
+2026-06-06 00:31:54 │ INFO    │ scraper │ Total records before dedup : 311
+2026-06-06 00:31:54 │ INFO    │ scraper │ Total records after  dedup : 188
+2026-06-06 00:31:54 │ INFO    │ scraper │ Raw data saved → C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\data\raw_jobs.csv  (188 rows)
+2026-06-06 00:31:54 │ INFO    │ main │ ✓ Scraped 188 raw records
+2026-06-06 00:31:54 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-06-06 00:31:54 │ INFO    │ main │ STEP 2 / 5 │ Data Cleaning & Feature Engineering
+2026-06-06 00:31:54 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-06-06 00:31:54 │ INFO    │ cleaner │ Loading raw data from C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\data\raw_jobs.csv
+2026-06-06 00:31:54 │ INFO    │ cleaner │ Shape on load: (188, 10)
+2026-06-06 00:31:54 │ INFO    │ cleaner │ Dropped 0 duplicate job_ids
+2026-06-06 00:31:54 │ INFO    │ cleaner │ Salary parsed – 72.3% have numeric value
+2026-06-06 00:31:54 │ INFO    │ cleaner │ Clean dataset shape: (188, 59)
+2026-06-06 00:31:54 │ INFO    │ cleaner │ Clean data saved → C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\data\clean_jobs.csv
+2026-06-06 00:31:54 │ INFO    │ main │ ✓ Clean dataset: 188 rows, 59 columns
+2026-06-06 00:31:54 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-06-06 00:31:54 │ INFO    │ main │ STEP 3 / 5 │ Exploratory Data Analysis
+2026-06-06 00:31:54 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-06-06 00:31:57 │ INFO    │ eda │ Running EDA – 188 rows, 59 columns
+2026-06-06 00:31:58 │ INFO    │ eda │ Saved plot → C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\output\01_top_skills.png
+2026-06-06 00:31:58 │ INFO    │ eda │ Saved plot → C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\output\02_hiring_trend.png
+2026-06-06 00:31:58 │ INFO    │ eda │ Saved plot → C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\output\03_location_distribution.png
+2026-06-06 00:31:59 │ INFO    │ eda │ Saved plot → C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\output\04_experience_analysis.png
+2026-06-06 00:32:00 │ INFO    │ eda │ Saved plot → C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\output\05_salary_distribution.png
+2026-06-06 00:32:01 │ INFO    │ eda │ Saved plot → C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\output\06_skill_salary_correlation.png
+2026-06-06 00:32:02 │ INFO    │ eda │ Saved plot → C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\output\07_skill_cooccurrence_heatmap.png
+2026-06-06 00:32:02 │ INFO    │ eda │ Saved plot → C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\output\08_top_companies.png
+2026-06-06 00:32:02 │ WARNING │ eda │ wordcloud not installed – skipping word cloud
+2026-06-06 00:32:03 │ INFO    │ eda │ Saved plot → C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\output\10_skill_by_level.png
+2026-06-06 00:32:03 │ INFO    │ eda │ EDA complete – 10 plots saved to C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\output
+2026-06-06 00:32:03 │ INFO    │ main │ ✓ Generated 9 EDA visualisations
+2026-06-06 00:32:03 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-06-06 00:32:03 │ INFO    │ main │ STEP 4 / 5 │ AI-Assisted Insights Generation
+2026-06-06 00:32:03 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-06-06 00:32:03 │ INFO    │ insights │ Insights report saved → C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\reports\insights_report.md
+2026-06-06 00:32:03 │ INFO    │ main │ ✓ Insights report generated (5190 chars)
+2026-06-06 00:32:03 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-06-06 00:32:03 │ INFO    │ main │ STEP 5 / 5 │ ML-Ready Dataset Engineering
+2026-06-06 00:32:03 │ INFO    │ main │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-06-06 00:32:04 │ INFO    │ dataset_eng │ ML dataset saved → C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\data\ml_ready_dataset.csv  (188 rows, 51 features, 4 targets)
+2026-06-06 00:32:04 │ INFO    │ dataset_eng │ ML schema saved → C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\output\ml_dataset_schema.json
+2026-06-06 00:32:04 │ INFO    │ main │ ✓ ML dataset: 188 rows, 61 columns
+2026-06-06 00:32:04 │ INFO    │ main │ ════════════════════════════════════════════════════════════
+2026-06-06 00:32:04 │ INFO    │ main │   Pipeline Complete – 112.3 seconds
+2026-06-06 00:32:04 │ INFO    │ main │ ════════════════════════════════════════════════════════════
+2026-06-06 00:32:04 │ INFO    │ main │   Outputs:
+2026-06-06 00:32:04 │ INFO    │ main │     Raw data    : C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\data\raw_jobs.csv
+2026-06-06 00:32:04 │ INFO    │ main │     Clean data  : C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\data\clean_jobs.csv
+2026-06-06 00:32:04 │ INFO    │ main │     ML dataset  : C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\data\ml_ready_dataset.csv
+2026-06-06 00:32:04 │ INFO    │ main │     EDA plots   : C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\output/
+2026-06-06 00:32:04 │ INFO    │ main │     Report      : C:\Users\niha9\OneDrive\Documents\deloitte files\credit_risk_intelligence\reports/insights_report.md
